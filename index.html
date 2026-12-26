@@ -208,6 +208,8 @@ h1,h2,h3,h4,p{margin:0}
   #dashKpi .kpi{overflow:visible}
   #dashKpi .kpi:last-child .info-tip .tip-box{left:auto;right:-8px}
   @media (max-width:1024px){#dashKpi .kpi:nth-child(even) .info-tip .tip-box{left:auto;right:-8px}}
+  /* 카드에 마우스를 올리면 떠오르면서(transform) 설명 말풍선이 옆 카드 밑에 깔리던 것 */
+  #dashKpi .kpi:hover,#dashKpi .kpi:focus-within,#dashKpi .kpi:has(.info-tip.on){z-index:5}
   .info-tip.off .tip-box{display:none!important}
   .info-tip:focus{outline:2px solid var(--acc-d,#0057b8);outline-offset:2px}
   @media (max-width:900px){.simple-grid{grid-template-columns:1fr}.simple-lists{grid-template-columns:1fr}}
